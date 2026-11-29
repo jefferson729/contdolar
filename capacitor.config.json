@@ -1,0 +1,7 @@
+{
+  "appId": "ec.capecons.contdolar",
+  "appName": "ContDólar",
+  "webDir": "www",
+  "android": { "backgroundColor": "#00463c" },
+  "plugins": { "LocalNotifications": { "smallIcon": "ic_stat_cd", "iconColor": "#E6F5C8" } }
+}
